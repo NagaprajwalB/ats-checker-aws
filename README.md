@@ -12,15 +12,15 @@ This is a Streamlit web application for an Applicant Tracking System (ATS) Resum
 
 ## Installation
 1. AWS EC2 Setup [ Free-tier ]
-    ```
-    Launch instance 
-    -> Name - myfirstvm
-    -> OS image - Ubuntu 
-    -> Instance type - t3.micro
-    -> Key pair not required
-    -> Networking - allow SSH, HTTPS, HTTP
-    -> Storage - 8 GB 
-    ```
+```
+Launch instance 
+-> Name - myfirstvm
+-> OS image - Ubuntu 
+-> Instance type - t3.micro
+-> Key pair not required
+-> Networking - allow SSH, HTTPS, HTTP
+-> Storage - 8 GB 
+```
 
 2. Connect -> EC2 instant Connect -> Connect 
 
@@ -33,10 +33,10 @@ sudo apt install poppler-utils -y
 
 3. Download Code into EC2 Machine 
 ```
-
+git clone https://github.com/NagaprajwalB/ats-checker-aws.git
 ```
 ```
-cd Application-Tracking-System
+cd ats-checker-aws
 ```
 
 4. Set Up a Virtual Environment
@@ -65,8 +65,8 @@ streamlit run app.py --server.port 8501 --server.enableCORS false
 ```
 
 ## Usage
-Open <public IP>:8501
-Input the job description in the text area provided.
-Upload the PDF resume using the "Upload your resume(PDF)..." button.
-Click on the desired action buttons to perform various analyses.
+* Open <public IP>:8501
+* Input the job description in the text area provided.
+* Upload the PDF resume using the "Upload your resume(PDF)..." button.
+* Click on the desired action buttons to perform various analyses.
 
