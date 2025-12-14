@@ -65,7 +65,7 @@ streamlit run app.py --server.port 8501 --server.enableCORS false
 ```
 
 ## Usage
-* Open <public IP>:8501
+* Open <public-IP>:8501
 * Input the job description in the text area provided.
 * Upload the PDF resume using the "Upload your resume(PDF)..." button.
 * Click on the desired action buttons to perform various analyses.
