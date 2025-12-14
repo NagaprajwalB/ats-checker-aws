@@ -51,7 +51,7 @@ pip install -r requirements.txt
 pip install google-generativeai
 ```
 6. Connect AWS ATS application with GCP Gemini AI 
-[ Get api key from the GCP ]
+* [ Get api key from the GCP ]
 
 ```
 mkdir -p .streamlit
